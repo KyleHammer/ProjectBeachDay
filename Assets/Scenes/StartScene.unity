@@ -3895,10 +3895,6 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6843238405658808142, guid: fb215df6743031741bfebd4fe4e85aa0, type: 3}
-      propertyPath: m_RootOrder
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 6843238405658808142, guid: fb215df6743031741bfebd4fe4e85aa0, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
       objectReference: {fileID: 0}
